@@ -29,6 +29,8 @@
   });
 </script>  
 ```
+点击查看实例：[prefetch example](https://fengma1992.github.io/FE-Note/examples/prefetch.html)
+
 同样我们也可以进行一些音乐的请求，比如做游戏的时候，我们可以提前加载游戏的资源：
 ```
 <link rel="preload" as="audio" href="./a.mp3">  
