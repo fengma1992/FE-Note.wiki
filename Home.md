@@ -1,2 +1,3 @@
 Welcome to the FE-Note wiki!
 ### 1.转屏兼容神器：[Media Query和matchMedia](https://github.com/fengma1992/FE-Note/wiki/Media-Query%E5%92%8CmatchMedia)
+### 2.[一次记住js的6个正则方法](https://github.com/fengma1992/FE-Note/wiki/%E4%B8%80%E6%AC%A1%E8%AE%B0%E4%BD%8Fjs%E7%9A%846%E4%B8%AA%E6%AD%A3%E5%88%99%E6%96%B9%E6%B3%95)
