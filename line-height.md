@@ -68,6 +68,9 @@ p {
   background-color: #cccccc;
     }
 ```
+
+![百分比](https://github.com/fengma1992/FE-Note/blob/master/illustrations/css/line-height/percentage.png)
+
 line-height的百分比(`200%`)和body的文字大小(`16px`)被用来计算值(`16px * 200% = 32px`)，这个计算出来的值会被层叠下去的元素所继承，所有继承下来的元素会忽略本身的font-size而使用相同的、body计算出来的line-height
 
 element|font-size|line-height|最终值
@@ -77,9 +80,6 @@ h1|32px|继承值-32px|32px
 p|24px|继承值-32px|32px
 .footer|12px|继承值-32px|32px
 line-height不会随着元素自身font-size做相应比例缩放
-
-![百分比](https://github.com/fengma1992/FE-Note/blob/master/illustrations/css/line-height/percentage.png)
-
 
 ## 2. 长度值(20px)
 ```
@@ -111,6 +111,9 @@ p {
   background-color: #cccccc;
     }
 ```
+
+![长度值](https://github.com/fengma1992/FE-Note/blob/master/illustrations/css/line-height/length.png)
+
 body的line-height长度值(20px)会被层叠下去的元素所继承，所有继承下来的元素会忽略本身的font-size而使用相同的、body设定的line-height值
 
 element|font-size|line-height|最终值
@@ -121,7 +124,6 @@ p|24px|继承值-20px|20px
 .footer|12px|继承值-20px|20px
 line-height不会随着元素自身font-size做相应比例缩放
 
-![长度值](https://github.com/fengma1992/FE-Note/blob/master/illustrations/css/line-height/length.png)
 
 
 ## 3. normal(视不同浏览器而定，一般为1.2)
@@ -154,6 +156,9 @@ p {
   background-color: #cccccc;
     }
 ```
+
+![normal](https://github.com/fengma1992/FE-Note/blob/master/illustrations/css/line-height/normal.png)
+
 现在所有继承body的line-height属性的元素不会忽略本身的font-size，使用基于自身font-size计算出来的line-height
 
 element|font-size|line-height|最终值
@@ -163,9 +168,6 @@ h1|32px|继承值-normal|32px*1.2=38.4px
 p|24px|继承值-normal|24px*1.2=28.8px
 .footer|12px|继承值-normal|12px*1.2=14.4px
 line-height会随着元素自身font-size做相应比例缩放
-
-![normal](https://github.com/fengma1992/FE-Note/blob/master/illustrations/css/line-height/normal.png)
-
 
 ## 3. 纯数字(2)
 ```
@@ -197,6 +199,9 @@ p {
   background-color: #cccccc;
     }
 ```
+
+![纯数字](https://github.com/fengma1992/FE-Note/blob/master/illustrations/css/line-height/number.png)
+
 现在所有继承body的line-height属性的元素不会忽略本身的font-size，使用基于自身font-size计算出来的line-height
 
 element|font-size|line-height|最终值
@@ -205,9 +210,8 @@ body|16px|2|16px*2=32px
 h1|32px|继承值-2|32px*2=64px
 p|24px|继承值-2|24px*2=48px
 .footer|12px|继承值-2|12px*2=24px
-line-height会随着元素自身font-size做相应比例缩放截图展示处
+line-height会随着元素自身font-size做相应比例缩放
 
-![纯数字](https://github.com/fengma1992/FE-Note/blob/master/illustrations/css/line-height/number.png)
 
 # 4. 最好的方式？
 一般来说，设置行高值为纯数字是最理想的方式，因为其会随着元素对应的font-size而缩放。
