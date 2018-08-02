@@ -4,6 +4,13 @@ HTML \<meta\>元素表示那些不能由其它HTML元相关元素 (\<base\>, \<l
 \<meta\>常用于定义页面的说明，关键字，最后修改日期，和其它的元数据。这些元数据将服务于浏览器（如何布局或重载页面），搜索引擎和其它网络服务。
 
 \<meta\>包含全局属性。
+注意：\<meta\>是一个空元素，因此必选写开始标签，不需写结束标签
+```html
+<meta> // 正确
+
+<meta/> // 没必要
+<meta></meta> // 没必要
+```
 
 ## charset
 
@@ -112,7 +119,7 @@ style-src cdn.example.org third-party.org; child-src https:
 
 
 ## name
-该属性定义文档级元数据的名称。不能和以下属性同时设置： itemprop, http-equiv 或 charset。
+该属性定义文档级元数据的名称。定义之后全局生效。不能和以下属性同时设置： itemprop, http-equiv 或 charset。
 
 ```html
 <!DOCTYPE HTML>
