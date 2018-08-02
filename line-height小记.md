@@ -1,7 +1,7 @@
-# 1. 字面意思
+## 字面意思
 行高（行间距）指的是文本行的基线间的距离或者说是两行文字之间的垂直距离。
 基线并不是汉字的下端沿，而是英文字母"x"的下端沿。具体英文字母x的角色可见张鑫旭大神的博客[字母’x’在CSS世界中的角色和故事](http://www.zhangxinxu.com/wordpress/2015/06/about-letter-x-of-css/)
-# 2. line-height在CSS中书写
+## line-height在CSS中书写
 CSS中起高度作用的应该就是height以及line-height了吧！如果一个标签没有定义height属性(包括百分比高度)，那么其最终表现的高度一定是由line-height起作用
 默认状态，浏览器使用1.0 - 1.2 line-height，这是一个初始值。
 line-height有五种定义方式：
@@ -35,10 +35,10 @@ body {
   font: 100%/1.2 sans-serif;
 }
 ```
-# 3. line-height计算
+## line-height计算
 有些CSS属性是可继承(inherited)(从层叠的元素里传递), 如color属性是可继承的，如果body定义了color属性，那么其内部的所有元素的color属性均默认会继承
 下面举例line-height属性值继承之间的差别
-## 1. 百分比(200%)
+* #### 百分比(200%)
 ```
 /* HTML */
 
@@ -81,7 +81,7 @@ p|24px|继承值-32px|32px
 .footer|12px|继承值-32px|32px
 line-height不会随着元素自身font-size做相应比例缩放
 
-## 2. 长度值(20px)
+* #### 长度值(20px)
 ```
 /* HTML */
 
@@ -126,7 +126,7 @@ line-height不会随着元素自身font-size做相应比例缩放
 
 
 
-## 3. normal(视不同浏览器而定，一般为1.2)
+* #### normal(视不同浏览器而定，一般为1.2)
 ```
 /* HTML */
 
@@ -169,7 +169,7 @@ p|24px|继承值-normal|24px*1.2=28.8px
 .footer|12px|继承值-normal|12px*1.2=14.4px
 line-height会随着元素自身font-size做相应比例缩放
 
-## 3. 纯数字(2)
+* #### 纯数字(2)
 ```
 /* HTML */
 
@@ -213,7 +213,7 @@ p|24px|继承值-2|24px*2=48px
 line-height会随着元素自身font-size做相应比例缩放
 
 
-# 4. 最好的方式？
+## 最好的方式？
 一般来说，设置行高值为纯数字是最理想的方式，因为其会随着元素对应的font-size而缩放。
 WCAG 2.0规定
 > 段落中的行距至少要1.5倍
